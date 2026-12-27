@@ -1,0 +1,1 @@
+Zero-login group expense splitter & debt simplifier built with Node.js, Express, and MongoDB featuring ACID transactions, aggregation analytics, and UPI links.
