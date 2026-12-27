@@ -1,0 +1,27 @@
+{
+  "name": "splix",
+  "version": "1.0.0",
+  "description": "Zero-login group expense splitter & debt simplifier built with Node.js, Express, and MongoDB featuring ACID transactions, aggregation analytics, and UPI links.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mihir-Kanti-Roy/Splix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mihir-Kanti-Roy/Splix/issues"
+  },
+  "homepage": "https://github.com/Mihir-Kanti-Roy/Splix#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
